@@ -12,16 +12,16 @@ require (
 	github.com/charmbracelet/x/ansi v0.12.0
 	github.com/go-chi/chi/v5 v5.5.0
 	github.com/muesli/termenv v0.16.0
-	github.com/oschwald/maxminddb-golang/v2 v2.9.1
+	github.com/oschwald/maxminddb-golang/v2 v2.10.0
 	github.com/santhosh-tekuri/jsonschema/v6 v6.0.3
 	github.com/spf13/cobra v1.10.2
 	github.com/uptrace/bun v1.3.0
 	github.com/uptrace/bun/dialect/sqlitedialect v1.3.0
-	go.etcd.io/bbolt v1.5.0
-	golang.org/x/crypto v0.60.0
+	go.etcd.io/bbolt v1.5.1
+	golang.org/x/crypto v0.61.0
 	golang.org/x/sys v0.51.0
-	golang.org/x/term v0.48.0
-	golang.org/x/text v0.44.0
+	golang.org/x/term v0.49.0
+	golang.org/x/text v0.45.0
 	gopkg.in/yaml.v3 v3.0.1
 	modernc.org/sqlite v1.64.0
 )
@@ -381,11 +381,11 @@ require (
 	go.yaml.in/yaml/v4 v4.0.0-rc.3 // indirect
 	golang.org/x/exp v0.0.0-20260908205506-85c1c2202aba // indirect
 	golang.org/x/mod v0.43.0 // indirect
-	golang.org/x/net v0.63.0 // indirect
+	golang.org/x/net v0.64.0 // indirect
 	golang.org/x/oauth2 v0.37.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
 	golang.org/x/time v0.16.0 // indirect
-	golang.org/x/tools v0.52.0 // indirect
+	golang.org/x/tools v0.53.0 // indirect
 	golang.org/x/xerrors v0.0.0-20240903120638-7835f813f4da // indirect
 	google.golang.org/api v0.308.0 // indirect
 	google.golang.org/genproto v0.0.0-20260715232425-e75dac1f907d // indirect
